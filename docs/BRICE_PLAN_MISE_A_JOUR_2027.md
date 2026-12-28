@@ -45,3 +45,11 @@ Le dépôt a été renommé sous `Monarque952/Portfolio-Brice-Merlin-MIAFFO`. La
 - Vérifier SEO et redirections, hreflang, sitemap et absence de contenu privé. Contrôler les dépendances et les alertes de sécurité avant mise en ligne.
 - Fournir une prévisualisation à Brice pour validation éditoriale. Objectif proposé première ou deuxième semaine de janvier 2027, sous réserve des validations et de la disponibilité du déploiement. Préparer sauvegarde, rollback et contrôle après livraison.
 - Ouvrir une PR de revue avec résultats et points en attente. Aucune fusion ou modification de production automatique dans cette mission documentaire.
+
+## Complément au lot 2 — Anecdotes marquantes
+
+- Ajouter une section « Anecdotes marquantes » dans Mon parcours, après la chronologie professionnelle. Prévoir deux groupes, expériences positives et expériences difficiles, avec deux ou trois récits par groupe lorsque Brice les aura fournis.
+- Pour chaque récit prévoir un identifiant stable, un titre, une période facultative, le contexte, le récit et l’enseignement si Brice souhaite le formuler. Ne pas inventer de dates ni de noms. Afficher uniquement les récits validés et publiés. Masquer la section lorsqu’aucun récit n’est disponible.
+- Recommandation technique à évaluer selon le portail existant : une collection Strapi dédiée aux anecdotes avec statut brouillon/publication, catégorie et champs localisés. Réutiliser les règles de sécurité, le portail et les composants de lecture existants lorsque possible. Éviter de publier ces récits automatiquement dans le Journal. Si une première livraison statique est retenue pour respecter le calendrier, isoler les données bilingues dans un fichier dédié et documenter la migration vers le CMS.
+- Faire relire chaque récit par Brice, particulièrement les événements difficiles. Anonymiser les tiers si nécessaire, vérifier les autorisations et ne jamais exposer les brouillons.
+- Tester l’ordre, les catégories, le rendu sans récit, le texte long, les deux langues, le mobile et les droits de publication. Les données fictives de test restent locales.
