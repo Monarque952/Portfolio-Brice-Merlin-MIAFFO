@@ -1,3 +1,11 @@
+# Mission éditoriale prioritaire — janvier 2027
+
+Avant toute modification applicative, lire [le positionnement](docs/BRICE_POSITIONNEMENT_2027.md), [le plan](docs/BRICE_PLAN_MISE_A_JOUR_2027.md) et [l’audit](docs/BRICE_AUDIT_BASE_2027.md). Ces documents précisent la nouvelle mission et remplacent les anciennes priorités lorsqu’elles divergent.
+
+Conserver la V2 Premium, le CMS et les parcours bilingues. Organiser les offres autour des banques et institutions financières, cabinets de formation, entreprises et administrations sous réserve des validations indiquées. Préserver les URL existantes et ne pas modifier le dépôt MYM-ADVISOR. Ne publier aucune information non validée. Implémenter sur une branche dédiée, tester, pousser les commits et ouvrir une PR de revue. Aucun déploiement ou merge automatique.
+
+---
+
 # AGENTS.md — Instructions obligatoires pour Codex
 
 Ce dépôt est exclusivement consacré au **portfolio personnel de Brice Merlin MIAFFO**.
