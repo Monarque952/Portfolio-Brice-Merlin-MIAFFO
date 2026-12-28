@@ -34,3 +34,7 @@ Analyse du code main, du CV fourni et des retours transmis. La passe précédent
 5. Le formulaire indique un état fidèle au résultat SMTP et conserve une alternative explicite en cas d’échec.
 6. Le design V2 et le portrait restent cohérents sur mobile et desktop, en clair et sombre.
 7. Une prévisualisation est disponible pour validation avant déploiement.
+
+## Complément reçu — Anecdotes marquantes
+
+Nouvelle demande de Brice pour la partie professionnelle de Mon parcours. Prévoir deux ou trois récits positifs et deux ou trois récits difficiles, à fournir et valider par Brice. La section n’est pas encore présente dans les templates examinés. Voir le positionnement et le complément au lot 2 du plan. L’acceptation exige un rendu bilingue, la confidentialité des brouillons et l’absence de récits inventés.
