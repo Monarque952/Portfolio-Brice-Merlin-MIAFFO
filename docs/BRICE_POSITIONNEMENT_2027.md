@@ -80,3 +80,11 @@ Le CV mentionne notamment le rôle de fondateur M-Y-M Advisor depuis décembre 2
 ## Validation
 
 Faire relire les textes FR et EN par Brice, notamment la géographie, les administrations, les diplômes, les modalités de détachement et les références de presse. Aucun engagement financier ni échange privé ne doit être publié.
+
+## Anecdotes marquantes
+
+Brice demande une rubrique « Anecdotes marquantes » dans son parcours professionnel. Il souhaite raconter deux ou trois événements vécus positivement et deux ou trois événements vécus négativement. Il fournira les récits. Aucun événement concret n’a encore été transmis.
+
+Présenter ces récits comme des expériences personnelles et des enseignements professionnels. Conserver la nuance de son récit et son droit de ne pas nommer les personnes ou les institutions. Ne pas transformer une expérience négative en accusation. Vérifier les faits, retirer les informations confidentielles et obtenir sa validation explicite avant publication. Ne publier aucun exemple fictif sous son nom.
+
+Prévoir deux regroupements lisibles, « Expériences positives » et « Expériences difficiles ». Les titres et conclusions restent à écrire avec Brice. Les versions FR/EN doivent être relues séparément. La rubrique appartient à Mon parcours et ne nécessite pas une entrée supplémentaire dans le menu principal.
